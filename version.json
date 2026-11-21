@@ -1,8 +1,8 @@
 {
-  "version": "v3.1.1",
-  "versionCode": 311,
+  "version": "v3.1.2",
+  "versionCode": 312,
   "minAllowed": 201,
   "killBelow": 200,
-  "url": "https://raw.githubusercontent.com/l2936923620a-coder/ACE-guard/main/ace_guard_v3.1.1.zip",
-  "changelog": "1. 新增内存压力守护：内存紧张时自动清理后台，避免整机换页卡死\n2. 新增崩溃自动恢复：游戏卡死或崩溃后自动清理残留进程并重新拉起\n3. 修复目录遮蔽退出后偶发残留的问题（源目录没删干净）\n4. WebUI 移除自检页面，自检改为直接查看日志\n5. 目录遮蔽默认关闭，需要时在配置里把 ENABLE_SHADOW 改回 1 即可"
+  "url": "https://raw.githubusercontent.com/l2936923620a-coder/ACE-guard/main/ace_guard_v3.1.2.zip",
+  "changelog": "1. 修正安装包结构：模块文件直接放在压缩包根目录，可直接在管理器里安装\n2. 新增内存压力守护：内存紧张时自动清理后台，避免整机换页卡死\n3. 新增崩溃自动恢复：游戏卡死或崩溃后自动清理残留进程并重新拉起\n4. 修复目录遮蔽退出后偶发残留的问题（源目录没删干净）\n5. WebUI 移除自检页面，自检改为直接查看日志\n6. 目录遮蔽默认关闭，需要时在配置里把 ENABLE_SHADOW 改回 1 即可"
 }
