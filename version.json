@@ -1,8 +1,8 @@
 {
-  "version": "v3.0.6",
-  "versionCode": 306,
+  "version": "v3.1.1",
+  "versionCode": 311,
   "minAllowed": 201,
   "killBelow": 200,
-  "url": "https://raw.githubusercontent.com/l2936923620a-coder/ACE-guard/main/ace_guard_v3.0.6.zip",
-  "changelog": "1. 模块整体改用系统自带运行环境，不再依赖模块目录下的工具\n2. 后台进程的系统占用更低，长时间运行更稳定\n3. 开机后模块自动切换到系统环境，无需任何设置\n4. 安装包校验改用系统自带解压工具，校验更准确\n5. 功能与之前完全一致"
+  "url": "https://raw.githubusercontent.com/l2936923620a-coder/ACE-guard/main/ace_guard_v3.1.1.zip",
+  "changelog": "1. 新增内存压力守护：内存紧张时自动清理后台，避免整机换页卡死\n2. 新增崩溃自动恢复：游戏卡死或崩溃后自动清理残留进程并重新拉起\n3. 修复目录遮蔽退出后偶发残留的问题（源目录没删干净）\n4. WebUI 移除自检页面，自检改为直接查看日志\n5. 目录遮蔽默认关闭，需要时在配置里把 ENABLE_SHADOW 改回 1 即可"
 }
